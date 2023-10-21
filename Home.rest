@@ -1,0 +1,24 @@
+Python Concepts: Logging
+========================
+
+Replacing stdout of print with logging
+--------------------------------------
+logging module is used to log into the stdout in place of print, which is highly limited in the information it can provide.
+
+Take a simple function:
+ 
+.. code:: python
+
+   import logging
+   def add(a, b):
+     return a + b
+
+instead of print(add(4, 5)), we log
+
+.. code:: python
+
+   logging.warning(add(4, 5))
+
+Increasing the logging information and controlling the level
+------------------------------------------------------------
+
