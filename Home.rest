@@ -17,8 +17,23 @@ instead of print(add(4, 5)), we log
 
 .. code:: python
 
-   logging.warning(add(4, 5))
+   logging.warning(add(4, 5)) -> WARNING:root:9
 
 Increasing the logging information and controlling the level
 ------------------------------------------------------------
+The default log can be reconfigured to improve or customize the output, the default level is logging.WARNING
+
+.. code:: python
+
+   logging.basicConfig(level=logging.INFO) 
+
+also, we can log into a file and improve the format (see the variety) if we add more to the config
+
+.. code:: python
+ 
+   logging.basicConfig(level=logging.INFO, format='%(levelname)s:%(name)s:%(asctime)s:- Result: %(message)s', filename='pylearn.log')
+
+File mode can be changed from 'a' (append) to 'w' (write) - this will always overwrite.
+
+
 
